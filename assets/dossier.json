@@ -1,0 +1,347 @@
+{
+  "competition": "news-image-20261126",
+  "entry_png_bytes": 189799,
+  "entry_png_sha256": "8a2ba0bc9eddc412c80b9cf3e957f5087b0e490f76b9fcd80c28ca5b2d6c0ae1",
+  "kpi": [
+    "31 dead in Cairo tanker fire",
+    "2 tankers hit sea mines near Hormuz",
+    "1,000,000 Palestinians threatened with displacement in Gaza",
+    "20% US tariff cap on 14 partners",
+    "100th Macy's parade postponed"
+  ],
+  "regions": {
+    "Africa": 4,
+    "East Asia": 4,
+    "Eastern Europe": 4,
+    "Gulf": 5,
+    "Levant": 5,
+    "North America": 3,
+    "South America": 1,
+    "Southeast Asia": 3,
+    "Western Europe": 6
+  },
+  "regions_total": 9,
+  "sources": [
+    "https://dailysummaryof.com/world/2026-11-26",
+    "Wire headlines via news search, 26 Nov 2026"
+  ],
+  "stories": [
+    {
+      "headline": "JAZAN REFINERY STRUCK",
+      "id": 1,
+      "label": "REPORTED",
+      "region": "Gulf",
+      "source": "Daily Summary Of",
+      "standfirst": "Hostile projectile hits Saudi refinery; 1 worker killed, several hurt. Operations halted; coalition blames Houthis.",
+      "utc": "19:21"
+    },
+    {
+      "headline": "CAIRO TANKER FIRE KILLS 31",
+      "id": 2,
+      "label": "OFFICIAL",
+      "region": "Africa",
+      "source": "Daily Summary Of",
+      "standfirst": "Fuel tanker overturns and burns on the Giza Ring Road; 31 dead, 21 hurt, 25+ vehicles destroyed. Driver detained.",
+      "utc": "00:54"
+    },
+    {
+      "headline": "MACY'S 100th PARADE MOVED TO SATURDAY",
+      "id": 3,
+      "label": "OFFICIAL",
+      "region": "North America",
+      "source": "Daily Summary Of",
+      "standfirst": "First postponement ever: East Coast storm brings gusts of 97 km/h and 2.5-5 cm of rain. NBC airs the 2025 parade instead.",
+      "utc": "00:52"
+    },
+    {
+      "headline": "ECB: DE COS CHOSEN AS NEXT PRESIDENT",
+      "id": 4,
+      "label": "OFFICIAL",
+      "region": "Western Europe",
+      "source": "Daily Summary Of",
+      "standfirst": "Eurozone leaders pick Spain's ex-central bank chief Pablo Hernandez de Cos; two more board posts filled.",
+      "utc": "04:09"
+    },
+    {
+      "headline": "SPAIN HEADS TO SNAP VOTE ON SUNDAY",
+      "id": 5,
+      "label": "OFFICIAL",
+      "region": "Western Europe",
+      "source": "Daily Summary Of",
+      "standfirst": "Sanchez calls elections for 29 Nov, 8 months early, after housing-law defeat. Polls put the People's Party narrowly ahead.",
+      "utc": "00:23"
+    },
+    {
+      "headline": "TWO TANKERS HIT SEA MINES",
+      "id": 6,
+      "label": "REPORTED",
+      "region": "Gulf",
+      "source": "Daily Summary Of",
+      "standfirst": "Two tankers explode and burn near Oman's Khasab in the Strait of Hormuz.",
+      "utc": "11:55"
+    },
+    {
+      "headline": "NATO SENDS AWACS OVER POLAND",
+      "id": 7,
+      "label": "OFFICIAL",
+      "region": "Eastern Europe",
+      "source": "Daily Summary Of",
+      "standfirst": "Radar jet sent up after 3 Russian missiles crashed in Poland on 20 Nov.",
+      "utc": "17:35"
+    },
+    {
+      "headline": "GAZA CEASEFIRE TALKS IN CAIRO",
+      "id": 8,
+      "label": "OFFICIAL",
+      "region": "Levant",
+      "source": "Daily Summary Of",
+      "standfirst": "Qatar's emir and Egypt's el-Sisi meet to hold the Gaza truce and push aid.",
+      "utc": "15:45"
+    },
+    {
+      "headline": "STRIKES KILL 3 IN KHARKIV",
+      "id": 9,
+      "label": "REPORTED",
+      "region": "Eastern Europe",
+      "source": "Daily Summary Of",
+      "standfirst": "Missiles and 113 drones hit Kharkiv; Ukraine downs 87. Homes, a school hit.",
+      "utc": "14:02"
+    },
+    {
+      "headline": "DEPARDIEU TO STAND TRIAL",
+      "id": 10,
+      "label": "OFFICIAL",
+      "region": "Western Europe",
+      "source": "Daily Summary Of",
+      "standfirst": "Paris court orders trial over alleged 2018 rape. Depardieu denies it.",
+      "utc": "13:46"
+    },
+    {
+      "headline": "MYANMAR DEFIES GENOCIDE RULING",
+      "id": 11,
+      "label": "OFFICIAL",
+      "region": "Southeast Asia",
+      "source": "Daily Summary Of",
+      "standfirst": "Myanmar's leader refuses parts of the ICJ genocide ruling on the Rohingya.",
+      "utc": "10:25"
+    },
+    {
+      "headline": "BLAST HITS SANAA",
+      "id": 12,
+      "label": "REPORTED",
+      "region": "Gulf",
+      "source": "Daily Summary Of",
+      "standfirst": "Blast in Sanaa as coalition intercepts missiles over Riyadh and drones in the east.",
+      "utc": "00:00"
+    },
+    {
+      "headline": "ZAMBIA BANS TERM-LIMITS PROTEST",
+      "id": 13,
+      "label": "OFFICIAL",
+      "region": "Africa",
+      "source": "Daily Summary Of",
+      "standfirst": "March against removing presidential term limits banned over clash fears.",
+      "utc": "00:22"
+    },
+    {
+      "headline": "ISIL ATTACK KILLS 2 IN HASAKAH",
+      "id": 14,
+      "label": "REPORTED",
+      "region": "Levant",
+      "source": "Daily Summary Of",
+      "standfirst": "Suicide attack on a checkpoint in NE Syria; 2 security staff dead, 5 hurt.",
+      "utc": "00:41"
+    },
+    {
+      "headline": "PUERTO RICO CANCELS LUMA DEAL 5-4",
+      "id": 15,
+      "label": "OFFICIAL",
+      "region": "North America",
+      "source": "Daily Summary Of",
+      "standfirst": "Supreme Court voids the power contract; 1 year to find a successor.",
+      "utc": "01:00"
+    },
+    {
+      "headline": "UKRAINE DAMAGES 5 JETS IN RUSSIA",
+      "id": 16,
+      "label": "REPORTED",
+      "region": "Eastern Europe",
+      "source": "Daily Summary Of",
+      "standfirst": "Strike on Savasleyka airbase hits 3 MiG-31s and 2 Su-34s, Kyiv says.",
+      "utc": "01:39"
+    },
+    {
+      "headline": "KIM: WIDEN TACTICAL NUKES",
+      "id": 17,
+      "label": "REPORTED",
+      "region": "East Asia",
+      "source": "Daily Summary Of",
+      "standfirst": "Kim Jong Un orders nuclear weapons deployed across more domains.",
+      "utc": "02:03"
+    },
+    {
+      "headline": "UK SANCTIONS HOUTHIS",
+      "id": 18,
+      "label": "OFFICIAL",
+      "region": "Gulf",
+      "source": "Daily Summary Of",
+      "standfirst": "Assets frozen, travel bans on the group and 4 leaders after Saudi port attacks.",
+      "utc": "02:04"
+    },
+    {
+      "headline": "BRAZIL, CHINA DENOUNCE TARIFFS",
+      "id": 19,
+      "label": "REPORTED",
+      "region": "South America",
+      "source": "Daily Summary Of",
+      "standfirst": "US plans tariffs on 14 partners; China faces a 20% cap, stackable to 45%.",
+      "utc": "03:54"
+    },
+    {
+      "headline": "EU LEADERS CLASH OVER BUDGET",
+      "id": 20,
+      "label": "REPORTED",
+      "region": "Western Europe",
+      "source": "Daily Summary Of",
+      "standfirst": "Brussels split on a Ukraine loan and the 2028-34 budget; Costa cuts 10% from the plan.",
+      "utc": "05:44"
+    },
+    {
+      "headline": "IRAQ JAILS 8 FRENCH FOR LIFE",
+      "id": 21,
+      "label": "OFFICIAL",
+      "region": "Levant",
+      "source": "Daily Summary Of",
+      "standfirst": "Court sentences 8 French nationals to life for joining Islamic State.",
+      "utc": "06:28"
+    },
+    {
+      "headline": "INDONESIA MINE FLOOD: 13 DEAD",
+      "id": 22,
+      "label": "OFFICIAL",
+      "region": "Southeast Asia",
+      "source": "Daily Summary Of",
+      "standfirst": "Rain floods an illegal gold mine in Bogor; 13 dead, 13 missing.",
+      "utc": "07:31"
+    },
+    {
+      "headline": "BANGKOK DEPOT BLAST HURTS 7",
+      "id": 23,
+      "label": "OFFICIAL",
+      "region": "Southeast Asia",
+      "source": "Daily Summary Of",
+      "standfirst": "Explosion at the Bangchak oil depot; 4 critically hurt. 120,000 barrels a day.",
+      "utc": "08:27"
+    },
+    {
+      "headline": "DRONE KILLS 5 IN ZAPORIZHIA",
+      "id": 24,
+      "label": "REPORTED",
+      "region": "Eastern Europe",
+      "source": "Daily Summary Of",
+      "standfirst": "Ukrainian drone hits a car park in occupied Zaporizhia; 5 dead, 3 hurt.",
+      "utc": "10:02"
+    },
+    {
+      "headline": "KENYA BLOCKS EBOLA FACILITY",
+      "id": 25,
+      "label": "OFFICIAL",
+      "region": "Africa",
+      "source": "Daily Summary Of",
+      "standfirst": "Court: US-backed 50-bed quarantine site built without public input. Works halted.",
+      "utc": "10:20"
+    },
+    {
+      "headline": "TANKER SINKS OFF IBIZA, 1 DEAD",
+      "id": 26,
+      "label": "OFFICIAL",
+      "region": "Western Europe",
+      "source": "Daily Summary Of",
+      "standfirst": "Malta-flagged Med Emre goes down with 7,000 tonnes of diesel; 1 of 17 crew dead.",
+      "utc": "11:27"
+    },
+    {
+      "headline": "ISRAEL THREATENS TO MOVE 1M IN GAZA",
+      "id": 27,
+      "label": "REPORTED",
+      "region": "Levant",
+      "source": "Daily Summary Of",
+      "standfirst": "Katz: 1 million Palestinians to be displaced unless Hamas disarms.",
+      "utc": "12:28"
+    },
+    {
+      "headline": "KUWAIT: 2 ITALIANS KILLED",
+      "id": 28,
+      "label": "REPORTED",
+      "region": "Gulf",
+      "source": "Daily Summary Of",
+      "standfirst": "Two Italian technicians die from shrapnel as Iranian drones are intercepted.",
+      "utc": "13:19"
+    },
+    {
+      "headline": "KURDISH PROTESTS ERUPT IN IRAQ",
+      "id": 29,
+      "label": "REPORTED",
+      "region": "Levant",
+      "source": "Daily Summary Of",
+      "standfirst": "Baghdad takes over Kurdish-run oil and borders; Irbil streets fill.",
+      "utc": "16:13"
+    },
+    {
+      "headline": "GUINEA-BISSAU VOTE DELAYED TO 2028",
+      "id": 30,
+      "label": "OFFICIAL",
+      "region": "Africa",
+      "source": "Daily Summary Of",
+      "standfirst": "Military rulers push elections from 6 Dec to 26 Nov 2028, 2 years on.",
+      "utc": "18:07"
+    },
+    {
+      "headline": "FIFA CONFIRMS CYBERATTACK",
+      "id": 31,
+      "label": "OFFICIAL",
+      "region": "Western Europe",
+      "source": "Wire reports",
+      "standfirst": "Hackers accessed personal and business information, FIFA says.",
+      "utc": "26 Nov"
+    },
+    {
+      "headline": "SPACEX CLEARED FOR 1M SATELLITES",
+      "id": 32,
+      "label": "OFFICIAL",
+      "region": "North America",
+      "source": "Wire reports",
+      "standfirst": "US authorises 1 million satellites for AI data centres in space.",
+      "utc": "26 Nov"
+    },
+    {
+      "headline": "NZ COALITION 1 SEAT SHORT",
+      "id": 33,
+      "label": "OFFICIAL",
+      "region": "East Asia",
+      "source": "Wire reports",
+      "standfirst": "Ruling coalition falls one seat short of a majority in knife-edge vote.",
+      "utc": "26 Nov"
+    },
+    {
+      "headline": "HUAWEI CONVICTED IN US TRIAL",
+      "id": 34,
+      "label": "OFFICIAL",
+      "region": "East Asia",
+      "source": "Wire reports",
+      "standfirst": "Huawei found guilty in a wide US criminal case over its Iran operations.",
+      "utc": "26 Nov"
+    },
+    {
+      "headline": "BANK OF KOREA RAISES KEY RATE",
+      "id": 35,
+      "label": "OFFICIAL",
+      "region": "East Asia",
+      "source": "Wire reports",
+      "standfirst": "Seoul lifts rates to fight rising prices.",
+      "utc": "26 Nov"
+    }
+  ],
+  "stories_total": 35,
+  "title": "The World in One Day \u2014 Thursday 26 November 2026"
+}
